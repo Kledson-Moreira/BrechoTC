@@ -1,0 +1,14 @@
+
+### Cadastrar produto
+POST http://localhost:8080/api/produtos
+Content-Type: application/json
+
+{
+  "nome": "Camisa Casual",
+  "tamanho": "M",
+  "preco": 49.90,
+  "quantidade": 10
+}
+
+### Listar produtos
+GET http://localhost:8080/api/produtos

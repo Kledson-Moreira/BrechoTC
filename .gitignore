@@ -1,0 +1,42 @@
+
+# IntelliJ e IDEs
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+
+# Java e Maven
+target/
+build/
+*.class
+
+# Node, React e Vite
+node_modules/
+dist/
+*.log
+
+# Arquivos de ambiente e credenciais
+.env
+.env.*
+!.env.example
+application-local.properties
+
+# Bancos locais
+*.db
+*.sqlite
+*.sqlite3
+
+# Arquivos compactados
+backend.zip
+frontend.zip
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+# Arquivos gerados pelo Maven
+backend/target/
+
+# Arquivos locais de configuração
+backend/.env
+backend/.env.*

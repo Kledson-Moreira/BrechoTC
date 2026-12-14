@@ -1,0 +1,574 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.pagina {
+  font-family: Arial, sans-serif;
+  color: #242424;
+  background-color: #ffffff;
+  min-height: 100vh;
+}
+
+.cabecalho {
+  min-height: 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 8%;
+  background-color: #ffffff;
+}
+
+.marca img {
+  width: 82px;
+  height: 82px;
+  object-fit: contain;
+  filter: brightness(0);
+}
+
+.cabecalho nav {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.cabecalho nav a {
+  text-decoration: none;
+  color: #242424;
+  font-size: 15px;
+}
+
+.cabecalho nav a:hover {
+  color: #8b735e;
+}
+
+.botao-admin {
+  background-color: #242424;
+  color: #ffffff;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.botao-admin:hover {
+  background-color: #806c58;
+}
+
+.apresentacao {
+  min-height: 540px;
+  background-color: #e9dfd3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.conteudo-apresentacao {
+  max-width: 780px;
+}
+
+.subtitulo {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 4px;
+  font-weight: bold;
+  color: #806c58;
+  margin-bottom: 25px;
+}
+
+.apresentacao h1 {
+  font-family: Georgia, serif;
+  font-size: 48px;
+  line-height: 1.25;
+  margin-bottom: 25px;
+}
+
+.apresentacao p {
+  font-size: 17px;
+  color: #555555;
+  margin-bottom: 35px;
+  line-height: 1.6;
+}
+
+.botao {
+  display: inline-block;
+  background-color: #242424;
+  color: #ffffff;
+  padding: 16px 32px;
+  text-decoration: none;
+  border-radius: 3px;
+  transition: background-color 0.3s;
+}
+
+.botao:hover {
+  background-color: #806c58;
+}
+
+.produtos,
+.sobre {
+  text-align: center;
+  padding: 90px 20px;
+}
+
+.produtos h2,
+.sobre h2 {
+  font-family: Georgia, serif;
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.produtos p,
+.sobre p {
+  color: #666666;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.lista-produtos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 280px));
+  justify-content: center;
+  gap: 25px;
+  max-width: 1100px;
+  margin: 45px auto 0;
+  text-align: left;
+}
+
+.cartao-produto {
+  background-color: #f5f1ec;
+  padding: 20px;
+  border-radius: 5px;
+  border: 1px solid #e5ddd3;
+  transition: transform 0.3s;
+}
+
+.cartao-produto:hover {
+  transform: translateY(-5px);
+}
+
+/* Aparência dos produtos sem estoque */
+
+.cartao-produto.esgotado {
+  opacity: 0.55;
+}
+
+.cartao-produto.esgotado .imagem-produto {
+  filter: grayscale(100%);
+}
+
+.cartao-produto.esgotado:hover {
+  transform: none;
+}
+
+
+.imagem-produto {
+  width: 100%;
+  height: 190px;
+  object-fit: contain;
+  background-color: #ffffff;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  display: block;
+}
+
+.cartao-produto h3 {
+  font-family: Georgia, serif;
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.cartao-produto p {
+  color: #555555;
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+
+.disponivel {
+  display: inline-block;
+  margin-top: 10px;
+  color: #426b45;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.indisponivel {
+  display: inline-block;
+  margin-top: 10px;
+  color: #a33d35;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.sobre {
+  background-color: #f5f1ec;
+}
+
+/* Área administrativa */
+
+.administracao {
+  min-height: 650px;
+  background-color: #f5f1ec;
+  padding: 70px 20px 90px;
+  text-align: center;
+}
+
+.administracao h1 {
+  font-family: Georgia, serif;
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.descricao-admin {
+  color: #666666;
+  margin-bottom: 35px;
+  line-height: 1.6;
+}
+
+.formulario-produto {
+  max-width: 550px;
+  margin: 0 auto;
+  padding: 35px;
+  background-color: #ffffff;
+  border: 1px solid #e5ddd3;
+  border-radius: 5px;
+  text-align: left;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 22px;
+}
+
+.campo label {
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 9px;
+}
+
+.campo input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #d5d0ca;
+  border-radius: 3px;
+  font-size: 15px;
+  font-family: Arial, sans-serif;
+}
+
+.campo input:focus {
+  outline: none;
+  border-color: #806c58;
+}
+
+.campo small {
+  color: #777777;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+.linha-campos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.botao-salvar,
+.botao-voltar {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 3px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.botao-salvar {
+  background-color: #242424;
+  color: #ffffff;
+  margin-top: 8px;
+}
+
+.botao-salvar:hover {
+  background-color: #806c58;
+}
+
+.botao-salvar:disabled {
+  background-color: #888888;
+  cursor: not-allowed;
+}
+
+.botao-voltar {
+  background-color: #e9dfd3;
+  color: #242424;
+  margin-top: 12px;
+}
+
+.botao-voltar:hover {
+  background-color: #ddd0c1;
+}
+
+.mensagem-sucesso {
+  color: #426b45;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.mensagem-erro {
+  color: #a33d35;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+footer {
+  background-color: #242424;
+  color: #ffffff;
+  text-align: center;
+  padding: 25px;
+}
+
+@media (max-width: 700px) {
+  .cabecalho {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+  }
+
+  .marca img {
+    width: 75px;
+    height: 75px;
+  }
+
+  .cabecalho nav {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .apresentacao {
+    min-height: 450px;
+  }
+
+  .apresentacao h1 {
+    font-size: 34px;
+  }
+
+  .produtos h2,
+  .sobre h2 {
+    font-size: 25px;
+  }
+
+  .lista-produtos {
+    grid-template-columns: minmax(0, 280px);
+  }
+
+  .administracao h1 {
+    font-size: 30px;
+  }
+
+  .formulario-produto {
+    padding: 25px 18px;
+  }
+}
+
+@media (max-width: 420px) {
+  .linha-campos {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
+
+/* Gerenciamento de produtos */
+
+.formulario-produto h2 {
+  font-family: Georgia, serif;
+  font-size: 23px;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.gerenciar-produtos {
+  max-width: 1000px;
+  margin: 70px auto 35px;
+}
+
+.gerenciar-produtos h2 {
+  font-family: Georgia, serif;
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.lista-admin {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  text-align: left;
+}
+
+.cartao-admin {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  padding: 18px;
+  background-color: #ffffff;
+  border: 1px solid #e5ddd3;
+  border-radius: 5px;
+}
+
+.cartao-admin img,
+.imagem-vazia {
+  width: 110px;
+  height: 130px;
+  flex-shrink: 0;
+  object-fit: contain;
+  background-color: #f5f1ec;
+  border-radius: 4px;
+}
+
+.imagem-vazia {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #777777;
+  font-size: 12px;
+  text-align: center;
+}
+
+.informacoes-admin {
+  min-width: 0;
+}
+
+.informacoes-admin h3 {
+  font-family: Georgia, serif;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.informacoes-admin p {
+  font-size: 13px;
+  color: #666666;
+  margin-bottom: 6px;
+}
+
+.acoes-produto {
+  display: flex;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.botao-editar,
+.botao-excluir {
+  padding: 9px 13px;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.botao-editar {
+  background-color: #e9dfd3;
+  color: #242424;
+}
+
+.botao-editar:hover {
+  background-color: #ddd0c1;
+}
+
+.botao-excluir {
+  background-color: #a33d35;
+  color: #ffffff;
+}
+
+.botao-excluir:hover {
+  background-color: #842e28;
+}
+
+.botao-voltar-inicio {
+  padding: 14px 25px;
+  background-color: #242424;
+  color: #ffffff;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  margin-top: 25px;
+}
+
+.botao-voltar-inicio:hover {
+  background-color: #806c58;
+}
+
+@media (max-width: 500px) {
+  .cartao-admin {
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px;
+  }
+
+  .cartao-admin img,
+  .imagem-vazia {
+    width: 90px;
+    height: 115px;
+  }
+
+  .informacoes-admin h3 {
+    font-size: 16px;
+  }
+}
+
+/* Novo cabeçalho Brechó TC */
+
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: #242424;
+  flex-shrink: 0;
+}
+
+.nome-marca {
+  font-family: Georgia, serif;
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.frase-cabecalho {
+  font-family: Georgia, serif;
+  font-size: 16px;
+  font-style: italic;
+  color: #806c58;
+  text-align: center;
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .cabecalho {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px 25px;
+  }
+
+  .frase-cabecalho {
+    order: 3;
+    width: 100%;
+  }
+}
+
+@media (max-width: 700px) {
+  .marca {
+    justify-content: center;
+  }
+
+  .nome-marca {
+    font-size: 18px;
+  }
+
+  .frase-cabecalho {
+    font-size: 14px;
+  }
+}
